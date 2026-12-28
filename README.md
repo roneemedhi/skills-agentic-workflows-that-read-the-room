@@ -1,12 +1,38 @@
 # Agentic Workflows That Read the Room
 
-<img src="https://octodex.github.com/images/Professortocat_v2.png" align="right" height="200px" />
+> A self-paced GitHub Skills exercise on agentic workflows.
 
-Hey roneemedhi!
+This repository is a GitHub Skills exercise workspace, not a standalone product. The exercise itself runs through the repository issue linked below.
 
-Mona here. I'm done preparing your exercise. Hope you enjoy! 💚
+🎓 **GitHub Skills:** [github.com/skills](https://github.com/skills)  
+🧭 **Go to Exercise:** [Exercise issue](https://github.com/roneemedhi/skills-agentic-workflows-that-read-the-room/issues/1)  
+🌐 **Full Executive Portfolio:** [productbyronee.me](https://productbyronee.me)
 
-Remember, it's self-paced so feel free to take a break! ☕️
+## Overview
 
-[![](https://img.shields.io/badge/Go%20to%20Exercise-%E2%86%92-1f883d?style=for-the-badge&logo=github&labelColor=197935)](https://github.com/roneemedhi/skills-agentic-workflows-that-read-the-room/issues/1)
+Exercise files, notes and site material for the GitHub Skills course "Agentic Workflows That Read the Room". There is no live demo of this exercise repository, so none is claimed.
 
+## Who it is for
+
+Learners working through GitHub Skills exercises on AI agents and automation.
+
+## Key Capabilities
+
+- Self-paced exercise workspace with notes and site material.
+- Exercise steps delivered through the linked GitHub issue.
+
+## Tech Stack
+
+Astro-based exercise site material, with notes and tests in the repository.
+
+## Quickstart
+
+No verified local run command is stated for this exercise repository. Start from the exercise issue linked above and follow its steps in this repository.
+
+## Contributing
+
+Issues and pull requests are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) first, keep changes focused, and describe how you tested them. Never commit secrets, API keys or personal information.
+
+## Licence
+
+MIT, see [LICENSE](LICENSE).
