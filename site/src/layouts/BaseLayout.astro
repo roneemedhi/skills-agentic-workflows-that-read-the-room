@@ -13,15 +13,25 @@ const {
 ---
 
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="light">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <script is:inline src="/theme.js"></script>
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <title>{title}</title>
     <meta name="description" content={description} />
   </head>
   <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="site-header__brand" href="/">Mona's GitHub Info</a>
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-pressed="false">Dark theme</button>
+    </header>
     <slot />
+    <footer class="site-footer">
+      <p>Mona's GitHub Info, an Astro exercise site. Updates are summarised from official GitHub sources and reviewed before publishing.</p>
+    </footer>
   </body>
 </html>

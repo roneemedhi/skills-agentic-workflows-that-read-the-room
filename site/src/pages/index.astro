@@ -285,7 +285,7 @@ const highlights = [
   title="Mona's GitHub Info"
   description="Mona's Astro website for the latest GitHub releases, blog stories, changelog highlights, and docs-backed guidance."
 >
-  <main class="page-shell">
+  <main class="page-shell" id="main">
     <section class="hero">
       <div class="hero__copy">
         <span class="eyebrow">Mona's Astro website</span>
@@ -320,21 +320,21 @@ const highlights = [
         <div class="orb orb--pink"></div>
         <div class="orb orb--blue"></div>
         <div class="hero-card hero-card--mona">
-          <img src={mona.src} alt="Mona character artwork" loading="eager" />
+          <img src={mona.src} width={mona.width} height={mona.height} alt="Mona character artwork" loading="eager" />
           <div>
             <p>Mona</p>
             <span>Curates the signal from GitHub’s fastest-moving updates</span>
           </div>
         </div>
         <div class="hero-card hero-card--copilot">
-          <img src={copilot.src} alt="GitHub Copilot artwork" />
+          <img src={copilot.src} width={copilot.width} height={copilot.height} alt="GitHub Copilot artwork" />
           <div>
             <p>Copilot</p>
             <span>Helps summarize and shape the newest information</span>
           </div>
         </div>
         <div class="hero-card hero-card--ducky">
-          <img src={ducky.src} alt="Ducky character artwork" />
+          <img src={ducky.src} width={ducky.width} height={ducky.height} alt="Ducky character artwork" />
           <div>
             <p>Ducky</p>
             <span>Keeps the homepage cheerful and approachable</span>
@@ -354,7 +354,7 @@ const highlights = [
         </a>
       </div>
       <div class="release-spotlight__media">
-        <img src={copilot.src} alt="Copilot artwork next to the latest release headline" />
+        <img src={copilot.src} width={copilot.width} height={copilot.height} alt="Copilot artwork next to the latest release headline" loading="lazy" decoding="async" />
       </div>
     </section>
 
@@ -420,7 +420,7 @@ const highlights = [
         </ul>
       </div>
       <div class="feature-band__media">
-        <img src={mona.src} alt="Mona artwork for site structure explanation" />
+        <img src={mona.src} width={mona.width} height={mona.height} alt="Mona artwork for site structure explanation" loading="lazy" decoding="async" />
       </div>
     </section>
 
@@ -466,7 +466,7 @@ const highlights = [
         </div>
       </div>
       <div class="closing-callout__art">
-        <img src={ducky.src} alt="Ducky artwork standing in for a cheerful mascot" />
+        <img src={ducky.src} width={ducky.width} height={ducky.height} alt="Ducky artwork standing in for a cheerful mascot" loading="lazy" decoding="async" />
       </div>
     </section>
   </main>
